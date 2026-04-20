@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings>
+  <category label="Settings">
+    <setting id="db_path" type="file" label="Database file path" />
+    <setting id="global_path" type="folder" label="Global media path" />
+  </category>
+</settings>
